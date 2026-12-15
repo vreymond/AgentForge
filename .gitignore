@@ -1,0 +1,22 @@
+# Operating system and editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+/tmp/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Node.js, Electron and build output
+node_modules/
+/out/
+/dist/
+*.tsbuildinfo
