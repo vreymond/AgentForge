@@ -2,6 +2,7 @@ import { resolve } from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'electron-vite'
+import manifest from './package.json' with { type: 'json' }
 
 export default defineConfig({
   main: {
@@ -18,6 +19,7 @@ export default defineConfig({
   },
   renderer: {
     root: resolve('src/renderer'),
+    define: { __APP_VERSION__: JSON.stringify(manifest.version) },
     resolve: {
       alias: { '@': resolve('src/renderer/src'), '@shared': resolve('src/shared') }
     },

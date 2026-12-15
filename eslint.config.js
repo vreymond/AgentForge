@@ -1,7 +1,6 @@
 import js from '@eslint/js'
 import prettier from 'eslint-config-prettier'
 import vue from 'eslint-plugin-vue'
-import globals from 'globals'
 import ts from 'typescript-eslint'
 
 export default ts.config(
@@ -11,7 +10,9 @@ export default ts.config(
   ...vue.configs['flat/recommended'],
   {
     files: ['**/*.vue'],
-    languageOptions: { parserOptions: { parser: ts.parser }, globals: globals.browser }
+    languageOptions: { parserOptions: { parser: ts.parser } },
+    // TypeScript already reports undefined names.
+    rules: { 'no-undef': 'off' }
   },
   {
     // Generated shadcn-vue components use single-word names such as Button.
