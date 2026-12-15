@@ -3,7 +3,7 @@
 An open-source desktop application to easily create, configure, validate, and install custom AI agents across multiple AI platforms.
 
 - **Author:** Valentin Reymond
-- **Version:** 0.0.1 (initial development state, not a published release)
+- **Version:** 0.0.1 (early development: agents cannot be created yet)
 
 ## Documentation
 
