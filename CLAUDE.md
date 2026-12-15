@@ -4,11 +4,15 @@ An open-source desktop application to easily create, configure, validate, and in
 
 AgentForge is a deterministic configuration file generator that runs entirely locally. The first version targets Claude Code agents only, but the architecture must leave room for other platforms.
 
-Current state: project structure and documentation only. No application code, dependencies or commands exist yet.
-
-## Planned stack
+## Stack
 
 Electron, electron-vite, Vue 3, strict TypeScript, Tailwind CSS, shadcn-vue, Lucide, Zod, YAML, Vitest, ESLint, Prettier, electron-builder. Target platforms: Windows, Linux, macOS.
+
+## Commands
+
+- `npm run dev`: start the application with hot reload
+- `npm run check`: lint, format check, type check, tests and build
+- `npm run format`: format the code
 
 ## Layout
 
