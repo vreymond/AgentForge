@@ -12,3 +12,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Core project documentation.
 - Electron, Vue and TypeScript foundations with a sandboxed application window.
 - Linting, formatting, type checking, tests and continuous integration.
+- Application shell with configuration and preview panels.
+- Light, dark and system themes.
